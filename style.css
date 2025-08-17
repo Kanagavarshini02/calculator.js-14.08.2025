@@ -1,0 +1,31 @@
+#calculator-container{
+    height: 550px;
+    width: 390px;
+    margin: 100px auto;
+    background-color:rgba(0, 0, 0, 0.518);
+    border-radius: 50px;
+}
+h1{
+    margin-top: 55px;
+    text-align: center;
+}
+#display-box{
+margin-left: 52px;
+}
+#button-box{
+    margin-left: 45px;
+}
+button{
+    height: 70px;
+    width: 70px;
+    background-color: rgb(107, 209, 250);
+    color: rgba(0, 0, 0, 0.646);
+    border-radius: 50px;
+}
+#display{
+    height:70px;
+    width: 275px;
+    background-color: rgb(244, 224, 199);
+    border-radius: 50px;
+    margin-bottom:10px ;
+}
